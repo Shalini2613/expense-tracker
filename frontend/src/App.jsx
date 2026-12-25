@@ -6,7 +6,7 @@ function App() {
 
   const [expenses, setExpenses] = useState([])
   useEffect(() => {
-  fetch('http://localhost:8080/api/expenses')
+  fetch(`${import.meta.env.VITE_API_URL}/api/expenses`)
     .then(response => response.json())
     .then(data => setExpenses(data))
     .catch(error => console.error('Error:', error))
@@ -27,7 +27,7 @@ function App() {
     amount: Number(amount)
   }
 
-  const response = await fetch('http://localhost:8080/api/expenses', {
+  const response = await fetch(`${import.meta.env.VITE_API_URL}/api/expenses`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
@@ -43,7 +43,7 @@ function App() {
 }
 async function deleteExpense(id) {
 
-  await fetch(`http://localhost:8080/api/expenses/${id}`, {
+  await fetch(`${import.meta.env.VITE_API_URL}/api/expenses/${id}`, {
     method: 'DELETE'
   })
 
