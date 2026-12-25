@@ -1,0 +1,88 @@
+
+  .container {
+  width: 500px;
+  max-width: calc(100% - 40px);
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  text-align: center;
+  color: #16a34a;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+input {
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+button {
+  padding: 12px;
+  background:#2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.expense {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding: 15px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  gap: 12px;
+}
+.container h2 {
+  color: #333;
+}
+
+.container span {
+  color: #333;
+}
+
+.container input {
+  background: white;
+  color: #222;
+}
+
+.container input::placeholder {
+  color: #777;
+}
